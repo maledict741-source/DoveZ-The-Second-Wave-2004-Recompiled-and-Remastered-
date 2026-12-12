@@ -1,4 +1,4 @@
-# DoveZ-The-Second-Wave-Recomp
+# DoveZ-The-Second-Wave-Full Port Android/Nintendo Switch/PC
 A sequência do shmup DOVE (1999) que também vai ter release aqui, agora rodando Android nativamente, Switch e atualizado no PC
 Só precisa do jobo base (que é de graça) no site oficial https://www.intergenies.com/games/dovez 
 
