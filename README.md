@@ -1,5 +1,5 @@
-# DoveZ: The Second Wave Recompiled - Postado e remasterizado  para Android/Nintendo Switch/PC
-A sequência do shmup DOVE (1999) que também vai ter release naqui, agora rodando Android nativamente, Switch e atualizado no PC
+# DoveZ: The Second Wave Recompiled - Postado e remasterizado  para Android/Nintendo Switch/PC (NÃO OFICIAL)
+A sequência do shmup DOVE (1999) que também vai ter release, agora rodando Android nativamente, Switch e atualizado no PC
 Só precisa do jogo base (que é de graça) no site oficial https://www.intergenies.com/games/dovez
 
 Vídeo de gameplay: https://youtu.be/f6zIirYXNHw
